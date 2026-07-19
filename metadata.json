@@ -1,0 +1,6 @@
+{
+  "name": "AI Health Monitoring & Emergency Response",
+  "description": "An enterprise-grade AI-powered health monitoring platform that predicts health issues using wearable sensor data, integrates Gemini AI assistance, and broadcasts emergency alerts to guardians in real-time.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
